@@ -10,7 +10,7 @@ Two fruits are randomly generated on the map. The player controls the snake’s 
 
 ---
 
-## Enviro $ Elma framework
+## Enviro & Elma framework
 **Enviro**
 
 Enviro is an agent-based simulation framework for developing interactive and autonomous systems in C++.
@@ -22,6 +22,7 @@ Enviro allows developers to easily define agents, control their behavior, handle
 Elma is a C++ event loop and finite state machine (FSM) library that integrates seamlessly with Enviro.
 It helps structure programs around time-driven events and state transitions, offering a clean, modular architecture for complex behaviors.
 Elma is particularly suited for robotics, embedded systems, and real-time simulations where timing and control logic are critical.
+
 ---
 
 ## Key Challenges & Solutions
