@@ -1,0 +1,143 @@
+{
+
+    "name": "Yuxuan's Final Project",
+    "ip": "0.0.0.0",
+    "port": 8765,
+
+    "buttons": [],
+
+    "agents": [
+        {
+            "definition": "defs/my_robot.json",
+            "style": { "fill": "lightgreen", "stroke": "black" },
+            "position": {
+                "label":"0",
+                "x": 0,
+                "y": 0,
+                "theta": 0
+            }
+        },
+        {
+            "definition": "defs/my_robot.json",
+            "style": { "fill": "darkgreen", "stroke": "black" },
+            "position": {
+                "label":"1",
+                "x": 0,
+                "y": 0,
+                "theta": 0
+            }
+        },
+        {
+            "definition": "defs/my_robot.json",
+            "style": { "fill": "darkgreen", "stroke": "black" },
+            "position": {
+                "label":"2",
+                "x": 0,
+                "y": 0,
+                "theta": 0
+            }
+        },
+        {
+            "definition": "defs/fruit.json",
+            "style": { "fill": "yellow", "stroke": "black" },
+            "position": {
+                "x": -50,
+                "y": -50,
+                "theta": 0
+            }
+        },
+        {
+            "definition": "defs/fruit.json",
+            "style": { "fill": "yellow", "stroke": "black" },
+            "position": {
+                "x": -200,
+                "y": -50,
+                "theta": 0
+            }
+        },
+        {
+            "definition": "defs/killer.json",
+            "style": { "fill": "brown", "stroke": "black" },
+            "position": {
+                "x": -160,
+                "y": 35,
+                "theta": 167
+            }
+        },
+        {
+        "definition": "defs/record.json",
+            "style": {
+                "fill": "white",
+                "stroke": "none",
+                "strokeWidth": 1
+            },
+            "position": {
+                "x": -340,
+                "y": -245,
+                "theta": 0
+            }
+        }
+
+        
+
+    ],
+
+    "statics": [
+        {
+            "style": { "fill": "gray", "stroke": "none" },
+            "shape": [
+                { "x": -350, "y": -230 },
+                { "x": -350,  "y": 230 },
+                { "x": -340,  "y": 230 },
+                { "x": -340, "y": -230 }
+            ]
+        },
+        {
+            "style": { "fill": "gray", "stroke": "none" },
+            "shape": [
+                { "x": 350, "y": -230 },
+                { "x": 350,  "y": 230 },
+                { "x": 340,  "y": 230 },
+                { "x": 340, "y": -230 }
+            ]
+        },
+        {
+            "style": { "fill": "gray", "stroke": "none" },
+            "shape": [
+                { "x": -350, "y": 240 },
+                { "x": 350,  "y": 240 },
+                { "x": 350,  "y": 230 },
+                { "x": -350, "y": 230 }
+            ]
+        },
+        {
+            "style": { "fill": "gray", "stroke": "none" },
+            "shape": [
+                { "x": -350, "y": -240 },
+                { "x": 350,  "y": -240 },
+                { "x": 350,  "y": -230 },
+                { "x": -350, "y": -230 }
+            ]   
+        },
+
+        {
+            "style": { "fill": "gray", "stroke": "none" },
+            "shape": [
+                { "x": -70, "y": 0 },
+                { "x": -100,  "y": 0 },
+                { "x": -100,  "y": 80 },
+                { "x": -70, "y": 80}
+            ]
+        },
+        {
+            "style": { "fill": "gray", "stroke": "none" },
+            "shape": [
+                { "x": 70, "y": 0 },
+                { "x": 100,  "y": 0 },
+                { "x": 100,  "y": -80 },
+                { "x": 70, "y": -80}
+            ]
+        }
+    ]
+
+}
